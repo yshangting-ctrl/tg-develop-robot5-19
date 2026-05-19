@@ -1,0 +1,10 @@
+#root, .ant-layout {
+  height: 100vh;
+}
+.ant-menu-item-selected {
+  background-color: #2A394D !important;
+}
+.ant-menu-sub{
+  background-color: #2A394D !important;
+}
+
